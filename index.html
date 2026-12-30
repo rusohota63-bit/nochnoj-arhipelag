@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ночной архипелаг: карта обучения</title>
+  <meta name="description" content="Карта обучения Школы нейронавыков. Каждый пройденный модуль зажигает свет в доме.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ночной архипелаг: карта обучения">
+  <meta property="og:description" content="Каждый пройденный модуль зажигает свет в доме. Макет для просмотра.">
+  <meta property="og:url" content="https://rusohota63-bit.github.io/nochnoj-arhipelag/">
+  <meta property="og:image" content="https://rusohota63-bit.github.io/nochnoj-arhipelag/img/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="coords.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="nz-map" aria-label="Карта обучения">
+    <div class="nz-stage">
+      <section class="nz-world nz-sea" aria-label="Острова">
+        <img class="nz-base" src="img/arhipelag-noch.webp" alt="" draggable="false">
+      </section>
+      <section class="nz-world nz-land" aria-label="Дома" hidden>
+        <img class="nz-base" src="img/ostrov-noch.webp" alt="" draggable="false">
+      </section>
+    </div>
+    <div class="nz-lanterns" aria-hidden="true"></div>
+    <header class="nz-intro">
+      <img src="img/logo-white.png" alt="NZ" width="74" height="74">
+      <div>
+        <h1>Ночной архипелаг</h1>
+        <p>Каждый пройденный модуль зажигает свет в доме</p>
+      </div>
+    </header>
+    <header class="nz-progress" hidden>
+      <button class="nz-back" type="button">К архипелагу</button>
+      <div class="nz-status" role="status">
+        <strong></strong>
+        <div class="nz-windows" aria-hidden="true"></div>
+      </div>
+      <button class="nz-continue nz-primary" type="button"></button>
+    </header>
+    <button type="button" class="nz-index" aria-haspopup="dialog"></button>
+    <footer class="nz-dock">
+      <div class="nz-rail">
+        <strong>Хочу…</strong>
+        <button type="button" class="nz-prev" aria-label="Предыдущие цели"></button>
+        <nav class="nz-goals" aria-label="Цели обучения"></nav>
+        <button type="button" class="nz-next" aria-label="Следующие цели"></button>
+      </div>
+      <button class="nz-reset" type="button" hidden>Начать макет заново</button>
+    </footer>
+    <aside class="nz-panel" role="dialog" aria-labelledby="nz-title" hidden>
+      <button class="nz-grip" aria-label="Развернуть карточку" type="button"></button>
+      <button class="nz-close" aria-label="Закрыть карточку" type="button"></button>
+      <div class="nz-scroll"></div>
+    </aside>
+    <p class="nz-toast" role="status" hidden></p>
+    <div class="nz-sr" role="status"></div>
+  </main>
+</body>
+</html>
